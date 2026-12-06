@@ -12,8 +12,8 @@ I'm Chiaki! I'm a graduate student in Shanghai Jiao Tong University, major in So
 <!--START_SECTION:waka-->
 
 ```txt
-Other   7 mins                ████████████████████░░░░░   79.60 %
-C#      1 min                 █████░░░░░░░░░░░░░░░░░░░░   20.40 %
+Other   15 mins               ██████████████████████░░░   88.56 %
+C#      1 min                 ███░░░░░░░░░░░░░░░░░░░░░░   11.44 %
 ```
 
 <!--END_SECTION:waka-->
